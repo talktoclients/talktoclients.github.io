@@ -1,0 +1,975 @@
+{
+  "source": {
+    "title": "Articulating Design Decisions",
+    "subtitle": "Communicate with Stakeholders, Keep Your Sanity, and Deliver the Best User Experience",
+    "author": "Tom Greever",
+    "edition": "2nd edition",
+    "year": 2020,
+    "note": "All 11 chapters referenced against the supplied EPUB. Principles are summarized; illustrative scripts and questions are original teaching examples, not quotations from the author."
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Great Designers Are Great Communicators",
+      "summary": "Good design work does not automatically win organizational support. Communication is part of design work, not an optional presentation skill.",
+      "themes": [
+        1,
+        4
+      ],
+      "source_sections": "“The Big Meeting”; “Design Is Subjective...Sort Of”; “The CEO Button”; “Home Page Syndrome”; “The Big Three”; “Make It Happen.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Design is partly subjective in perception, but evaluation can be anchored in the problems solved and experience delivered. Personal preference alone is not a good decision criterion.</li>\n<li>Visual work is easy for everyone to react to, even when they lack professional design expertise. Requests such as the “CEO button” or the overloaded home page can emerge from genuine stakeholder priorities.</li>\n<li>The strongest idea is not guaranteed to be implemented. Designers must explain <em>why</em> an approach works and gain support from the people who can approve, build, or influence it.</li>\n<li>Greever's <strong>Big Three</strong> questions are foundational: <strong>What problem does it solve? How does it affect the user? Why is it better than the alternative?</strong></li>\n<li>The chapter frames design success around solving a problem, making the experience usable, and obtaining the support needed to implement it.</li>\n</ul>\n</div>",
+          "text": "Book principle: Design is partly subjective in perception, but evaluation can be anchored in the problems solved and experience delivered. Personal preference alone is not a good decision criterion. Visual work is easy for everyone to react to, even when they lack professional design expertise. Requests such as the “CEO button” or the overloaded home page can emerge from genuine stakeholder priorities. The strongest idea is not guaranteed to be implemented. Designers must explain why an approach works and gain support from the people who can approve, build, or influence it. Greever's Big Three questions are foundational: What problem does it solve? How does it affect the user? Why is it better than the alternative? The chapter frames design success around solving a problem, making the experience usable, and obtaining the support needed to implement it."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p>Treat the screen as the visible result of a decision process, not the complete explanation. A client sees a button, color, or layout; your job is to reconnect that visible detail to the user's task and the organization's goal.</p>\n</div>",
+          "text": "Treat the screen as the visible result of a decision process, not the complete explanation. A client sees a button, color, or layout; your job is to reconnect that visible detail to the user's task and the organization's goal."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>When a client asks, “Why did you do it this way?”</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “The main problem was that customers couldn't tell which step came next. We placed one primary action here so the next step is clear. We also considered putting both actions side by side, but that gives them equal emphasis and makes the choice less obvious.”</p>\n</blockquote>\n<p><strong>When you are about to show work:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Before we look at the screens, I'd like to restate the problem we're solving and the two criteria we'll use to judge the design.”</p>\n</blockquote>\n<p><strong>When someone says, “I don't like it”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Thanks—that's useful to know. Which part feels ineffective for the customer or for the goal we're trying to achieve?”</p>\n</blockquote>\n<p><strong>Why these work:</strong> They move the conversation from preferences to shared evaluation criteria.</p>\n</div>",
+          "text": "When a client asks, “Why did you do it this way?” Practice script: “The main problem was that customers couldn't tell which step came next. We placed one primary action here so the next step is clear. We also considered putting both actions side by side, but that gives them equal emphasis and makes the choice less obvious.” When you are about to show work: Practice script: “Before we look at the screens, I'd like to restate the problem we're solving and the two criteria we'll use to judge the design.” When someone says, “I don't like it”: Practice script: “Thanks—that's useful to know. Which part feels ineffective for the customer or for the goal we're trying to achieve?” Why these work: They move the conversation from preferences to shared evaluation criteria."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>What problem does this design need to solve for the user?</li><li>Which customer action should this page make easiest?</li><li>What outcome matters more than any one visual preference?</li><li>What alternative should we compare this against?</li></ul><h3>Questions to ask yourself</h3><ul><li>Have I explained the problem, user effect, and alternative?</li><li>Am I using a vague description such as “cleaner” where a concrete outcome is needed?</li><li>Which parts of my rationale are observed facts versus hypotheses?</li></ul>",
+          "text": "What problem does this design need to solve for the user? Which customer action should this page make easiest? What outcome matters more than any one visual preference? What alternative should we compare this against? Have I explained the problem, user effect, and alternative? Am I using a vague description such as “cleaner” where a concrete outcome is needed? Which parts of my rationale are observed facts versus hypotheses?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Common beginner mistake</h3><p>“It's a cleaner design” or “This is more modern.” Those claims rarely establish how the experience improves. Replace them with a user task, a business outcome, and a comparison. Do not claim numerical results without evidence.</p>\n</div>",
+          "text": "“It's a cleaner design” or “This is more modern.” Those claims rarely establish how the experience improves. Replace them with a user task, a business outcome, and a comparison. Do not claim numerical results without evidence."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Stakeholders Are People Too",
+      "summary": "Understand and build trust with the people who influence your design decisions. They bring responsibilities, fears, priorities, and incentives—not merely opinions about design.",
+      "themes": [
+        1,
+        3
+      ],
+      "source_sections": "“See Their Perspective”; “Develop Empathy”; “Ask Good Questions”; “Identifying Influencers”; “Stakeholder Values”; “Build Good Relationships.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Seeing stakeholders as humans changes how you interpret their behavior. An apparently arbitrary request may be rooted in the pressure they face.</li>\n<li>Build rapport through shared experiences, empathy, genuine curiosity, and professional reliability.</li>\n<li>Ask about the stakeholder's work, success criteria, constraints, and concerns. Make it easier for them to succeed in their own role.</li>\n<li>Identify <strong>team, executive, and external influencers</strong>; formal title is not the only source of influence.</li>\n<li>Different functions value different things. Executives may emphasize vision and outcomes; engineers feasibility; product owners priorities and requirements; project managers delivery; marketing/content teams communication and brand consistency. These are <strong>starting hypotheses</strong>, not stereotypes.</li>\n<li>Strong relationships are developed across the project, not manufactured minutes before a critical meeting.</li>\n</ul>\n</div>",
+          "text": "Book principle: Seeing stakeholders as humans changes how you interpret their behavior. An apparently arbitrary request may be rooted in the pressure they face. Build rapport through shared experiences, empathy, genuine curiosity, and professional reliability. Ask about the stakeholder's work, success criteria, constraints, and concerns. Make it easier for them to succeed in their own role. Identify team, executive, and external influencers ; formal title is not the only source of influence. Different functions value different things. Executives may emphasize vision and outcomes; engineers feasibility; product owners priorities and requirements; project managers delivery; marketing/content teams communication and brand consistency. These are starting hypotheses , not stereotypes. Strong relationships are developed across the project, not manufactured minutes before a critical meeting."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p>Instead of “Why is this person interfering?”, ask “What do they need to be confident about? What information might they have that I don't?” Stakeholder empathy is as important as user empathy, but it does not mean agreeing with every request.</p>\n</div>",
+          "text": "Instead of “Why is this person interfering?”, ask “What do they need to be confident about? What information might they have that I don't?” Stakeholder empathy is as important as user empathy, but it does not mean agreeing with every request."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>Before work begins or in an early one-on-one:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “What would make this project a success from your perspective? Is there anything you will personally be accountable for?”</p>\n</blockquote>\n<p><strong>When an executive demands a prominent feature:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “It sounds like visibility of this feature is important to you. Is the priority that every customer sees it immediately, or that the people who need it can reliably find it?”</p>\n</blockquote>\n<p><strong>When working with engineering:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Could we review this interaction together before I finalize it? I'd like to understand the implementation constraints and see where we have flexibility.”</p>\n</blockquote>\n<p><strong>When working with a project manager:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “What decisions do we need to settle this week to avoid putting the schedule at risk?”</p>\n</blockquote>\n<p><strong>Why these work:</strong> They expose hidden priorities early, demonstrate respect for different expertise, and reduce surprises.</p>\n</div>",
+          "text": "Before work begins or in an early one-on-one: Practice script: “What would make this project a success from your perspective? Is there anything you will personally be accountable for?” When an executive demands a prominent feature: Practice script: “It sounds like visibility of this feature is important to you. Is the priority that every customer sees it immediately, or that the people who need it can reliably find it?” When working with engineering: Practice script: “Could we review this interaction together before I finalize it? I'd like to understand the implementation constraints and see where we have flexibility.” When working with a project manager: Practice script: “What decisions do we need to settle this week to avoid putting the schedule at risk?” Why these work: They expose hidden priorities early, demonstrate respect for different expertise, and reduce surprises."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>What does success on this project mean for your role?</li><li>Which risks or constraints are you responsible for?</li><li>Who else can approve, block, or influence this decision?</li><li>What evidence would help you make this decision confidently?</li></ul><h3>Questions to ask yourself</h3><ul><li>Am I interpreting a request through the person’s actual responsibility or merely their job title?</li><li>What might this stakeholder know that I do not?</li><li>Have I invested in trust before asking for agreement?</li></ul>",
+          "text": "What does success on this project mean for your role? Which risks or constraints are you responsible for? Who else can approve, block, or influence this decision? What evidence would help you make this decision confidently? Am I interpreting a request through the person’s actual responsibility or merely their job title? What might this stakeholder know that I do not? Have I invested in trust before asking for agreement?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Important nuance</h3><p>Do not use personal rapport as a technique for extracting agreement. Be genuinely interested, respect boundaries, and give people useful context and recognition. Do not assume a person's values solely from job title.</p>\n</div>",
+          "text": "Do not use personal rapport as a technique for extracting agreement. Be genuinely interested, respect boundaries, and give people useful context and recognition. Do not assume a person's values solely from job title."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Design the Meeting",
+      "summary": "The quality of design feedback is shaped before the meeting starts. Prepare the context, audience, materials, and decision process deliberately.",
+      "themes": [
+        2,
+        6,
+        7
+      ],
+      "source_sections": "“Set the Context”; “Optimize for Memory”; “Remove Distractions”; “Anticipate Reactions”; “Create a Support Network”; “Do a Dress Rehearsal”; “Tips for Remote Meetings”; “What About Discussions by Email or Chat?”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Set context so participants know what they are seeing, why it matters, and what is expected of them.</li>\n<li>Make the meeting invitation specific. Generic titles such as “Design Review” may be less informative than a project- and topic-specific title.</li>\n<li>Design for retention using the book's discussion of <strong>primacy and recency, repetition, surprise, and mixed media</strong>. Break longer presentations into focused segments.</li>\n<li>Remove distractions. Avoid putting stakeholders in a position where they react to irrelevant details before understanding the larger decision.</li>\n<li>Anticipate reactions: list probable objections, prepare alternatives, and assemble relevant user research or data.</li>\n<li>Build a support network by reviewing ideas with key colleagues before a high-stakes meeting; rehearse aloud, not only mentally.</li>\n<li>For remote meetings, consider visibility, audio, engagement, and how to show both speaker and design. Greever prefers narrated video to isolated screenshots when asynchronous review is unavoidable.</li>\n</ul>\n</div><div class=\"subsection\"><h3>Meeting preparation checklist</h3><ul>\n<li>[ ] One sentence defining the problem.</li>\n<li>[ ] Specific decision needed; clear decision owner.</li>\n<li>[ ] People included for a reason; missing perspectives identified.</li>\n<li>[ ] Agreed evaluation criteria.</li>\n<li>[ ] Designs presented at the appropriate fidelity.</li>\n<li>[ ] Evidence and constraints ready; unknowns acknowledged.</li>\n<li>[ ] At least two likely objections anticipated.</li>\n<li>[ ] Relevant alternatives or comparisons available.</li>\n<li>[ ] Meeting rehearsed; links/screens ready.</li>\n<li>[ ] Plan for capturing the final decision.</li>\n</ul>\n</div>",
+          "text": "Book principle: Set context so participants know what they are seeing, why it matters, and what is expected of them. Make the meeting invitation specific. Generic titles such as “Design Review” may be less informative than a project- and topic-specific title. Design for retention using the book's discussion of primacy and recency, repetition, surprise, and mixed media . Break longer presentations into focused segments. Remove distractions. Avoid putting stakeholders in a position where they react to irrelevant details before understanding the larger decision. Anticipate reactions: list probable objections, prepare alternatives, and assemble relevant user research or data. Build a support network by reviewing ideas with key colleagues before a high-stakes meeting; rehearse aloud, not only mentally. For remote meetings, consider visibility, audio, engagement, and how to show both speaker and design. Greever prefers narrated video to isolated screenshots when asynchronous review is unavoidable. [ ] One sentence defining the problem. [ ] Specific decision needed; clear decision owner. [ ] People included for a reason; missing perspectives identified. [ ] Agreed evaluation criteria. [ ] Designs presented at the appropriate fidelity. [ ] Evidence and constraints ready; unknowns acknowledged. [ ] At least two likely objections anticipated. [ ] Relevant alternatives or comparisons available. [ ] Meeting rehearsed; links/screens ready. [ ] Plan for capturing the final decision."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p>A design meeting is an experience you design for other people. Its desired outcome is often <strong>a clear decision</strong>, not merely “showing progress.”</p>\n</div>",
+          "text": "A design meeting is an experience you design for other people. Its desired outcome is often a clear decision , not merely “showing progress.”"
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>In the invitation:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Checkout UX: payment-step options. Goal: decide which approach to prototype. Please review the two options in advance; we'll compare them against user clarity, accessibility, and implementation effort.”</p>\n</blockquote>\n<p><strong>At the start:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Today we'll decide on the checkout sequence. The problem is a high number of abandoned sessions, although we haven't yet established why users abandon. I'll show the current flow, two alternatives, and the evidence we have. I'd especially like input from product on goals and from engineering on feasibility.”</p>\n</blockquote>\n<p><strong>Between sections:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “We've agreed on the first step. Now let's focus only on payment confirmation; we can return to visual polish after the interaction is settled.”</p>\n</blockquote>\n<p><strong>Before a contentious review:</strong></p>\n<blockquote>\n<p><strong>Practice script to a colleague:</strong> “I expect a concern about hiding the secondary option. Can you challenge my reasoning now so I can see what I'm missing?”</p>\n</blockquote>\n<p><strong>Why these work:</strong> Good context and selective attention produce more useful feedback than an unstructured reveal.</p>\n</div>",
+          "text": "In the invitation: Practice script: “Checkout UX: payment-step options. Goal: decide which approach to prototype. Please review the two options in advance; we'll compare them against user clarity, accessibility, and implementation effort.” At the start: Practice script: “Today we'll decide on the checkout sequence. The problem is a high number of abandoned sessions, although we haven't yet established why users abandon. I'll show the current flow, two alternatives, and the evidence we have. I'd especially like input from product on goals and from engineering on feasibility.” Between sections: Practice script: “We've agreed on the first step. Now let's focus only on payment confirmation; we can return to visual polish after the interaction is settled.” Before a contentious review: Practice script to a colleague: “I expect a concern about hiding the secondary option. Can you challenge my reasoning now so I can see what I'm missing?” Why these work: Good context and selective attention produce more useful feedback than an unstructured reveal."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>What must we decide by the end of this meeting?</li><li>Which users and success criteria should guide our feedback?</li><li>What concerns do you want to make sure we cover?</li><li>Who is responsible for final approval and the follow-up?</li></ul><h3>Questions to ask yourself</h3><ul><li>Did I tell everyone what they are reviewing and what kind of feedback is useful?</li><li>Can I anticipate likely objections and show honest alternatives?</li><li>Is this meeting overloaded with unrelated decisions?</li><li>Have I prepared a short summary and next steps?</li></ul>",
+          "text": "What must we decide by the end of this meeting? Which users and success criteria should guide our feedback? What concerns do you want to make sure we cover? Who is responsible for final approval and the follow-up? Did I tell everyone what they are reviewing and what kind of feedback is useful? Can I anticipate likely objections and show honest alternatives? Is this meeting overloaded with unrelated decisions? Have I prepared a short summary and next steps?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Nuance for asynchronous work</h3><p>Greever is skeptical of substantive design decisions made through isolated email or chat reactions and proposes narrated walkthroughs as an alternative. <strong>Supplement:</strong> For distributed teams, a recorded walkthrough plus clearly written criteria, specific questions, an accessible decision record, and an option for live discussion can work well; do not treat camera use as universally mandatory.</p>\n<hr />\n</div>",
+          "text": "Greever is skeptical of substantive design decisions made through isolated email or chat reactions and proposes narrated walkthroughs as an alternative. Supplement: For distributed teams, a recorded walkthrough plus clearly written criteria, specific questions, an accessible decision record, and an option for live discussion can work well; do not treat camera use as universally mandatory."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Listen to Understand",
+      "summary": "Do not respond to the first words you hear as though they fully reveal the problem. Listen for needs, clarify, record, and reframe feedback into language about effectiveness.",
+      "themes": [
+        2,
+        3,
+        5
+      ],
+      "source_sections": "“Implicit Listening”; “Let Them Talk”; “Hear What Isn't Being Said”; “The Art of the Pause”; “Explicit Listening”; “Include the Why”; “Repeat and Rephrase.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Greever distinguishes <strong>implicit listening</strong> (allowing people to speak, noticing what is and is not said, pausing, uncovering the underlying issue) and <strong>explicit listening</strong> (taking notes, including reasons, repeating and rephrasing).</li>\n<li>Let stakeholders finish. A pause may invite more useful information than an immediate defense.</li>\n<li>Record not only the requested change but the <strong>why</strong> behind it.</li>\n<li>Translate expressions of “like/dislike” into questions about what <strong>works/does not work</strong>.</li>\n<li>Use paraphrasing to confirm understanding before arguing about solutions.</li>\n<li>Distinguish the symptom (“move that control”) from the problem (“users may not understand what the control does”).</li>\n</ul>\n</div>",
+          "text": "Book principle: Greever distinguishes implicit listening (allowing people to speak, noticing what is and is not said, pausing, uncovering the underlying issue) and explicit listening (taking notes, including reasons, repeating and rephrasing). Let stakeholders finish. A pause may invite more useful information than an immediate defense. Record not only the requested change but the why behind it. Translate expressions of “like/dislike” into questions about what works/does not work . Use paraphrasing to confirm understanding before arguing about solutions. Distinguish the symptom (“move that control”) from the problem (“users may not understand what the control does”)."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p>Feedback is evidence about a stakeholder's reaction—not automatically a validated diagnosis of the user's problem and not automatically a mandated solution. Listening helps you separate the two.</p>\n</div>",
+          "text": "Feedback is evidence about a stakeholder's reaction—not automatically a validated diagnosis of the user's problem and not automatically a mandated solution. Listening helps you separate the two."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>When a client says, “Move the search bar to the top”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I can explore that. What is happening with the current placement that isn't working for customers?”</p>\n</blockquote>\n<p><strong>When a client says, “These buttons are confusing”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “What I hear you saying is that customers may not recognize which options are available, or why some are unavailable. Is that the concern?”</p>\n</blockquote>\n<p><strong>When the feedback seems contradictory:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I want to make sure I understand. Earlier we prioritized a short page; now we're considering more information above the fold. Has the priority changed, or are we solving a different problem?”</p>\n</blockquote>\n<p><strong>When you need time to understand:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Could you walk me through what led you to that reaction?”</p>\n</blockquote>\n<p><strong>When confirming notes:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I'm writing this down as: ‘Customers need to recognize which checkout options are currently available.’ Is that accurate, or have I missed something?”</p>\n</blockquote>\n<p><strong>Why these work:</strong> You validate the concern without prematurely accepting a proposed solution.</p>\n</div>",
+          "text": "When a client says, “Move the search bar to the top”: Practice script: “I can explore that. What is happening with the current placement that isn't working for customers?” When a client says, “These buttons are confusing”: Practice script: “What I hear you saying is that customers may not recognize which options are available, or why some are unavailable. Is that the concern?” When the feedback seems contradictory: Practice script: “I want to make sure I understand. Earlier we prioritized a short page; now we're considering more information above the fold. Has the priority changed, or are we solving a different problem?” When you need time to understand: Practice script: “Could you walk me through what led you to that reaction?” When confirming notes: Practice script: “I'm writing this down as: ‘Customers need to recognize which checkout options are currently available.’ Is that accurate, or have I missed something?” Why these work: You validate the concern without prematurely accepting a proposed solution."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>What did you notice that makes this part feel ineffective?</li><li>Could you walk me through the situation you are worried about?</li><li>When you say “confusing,” what specific action may be unclear?</li><li>What I hear you saying is ___. Is that accurate?</li></ul><h3>Questions to ask yourself</h3><ul><li>Have I listened to the whole concern without immediately defending the design?</li><li>Did I record the reason behind the request, not only the requested change?</li><li>Could this complaint be a symptom of another problem?</li></ul>",
+          "text": "What did you notice that makes this part feel ineffective? Could you walk me through the situation you are worried about? When you say “confusing,” what specific action may be unclear? What I hear you saying is ___. Is that accurate? Have I listened to the whole concern without immediately defending the design? Did I record the reason behind the request, not only the requested change? Could this complaint be a symptom of another problem?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Common mistake</h3><p>Treating “Tell me why” as a disguised “Prove that I'm wrong.” Ask with genuine curiosity. A blunt “Why?” can sound accusatory; questions about observed problems are often more productive.</p>\n</div>",
+          "text": "Treating “Tell me why” as a disguised “Prove that I'm wrong.” Ask with genuine curiosity. A blunt “Why?” can sound accusatory; questions about observed problems are often more productive."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Get in the Right Mindset",
+      "summary": "A defensive attitude, ego, and combative language undermine good reasoning. Move from protecting your work to helping the group reach a decision.",
+      "themes": [
+        1,
+        5
+      ],
+      "source_sections": "“Understand Your Role”; “Check Your Ego at the Door”; “Lead with a YES”; “Establish a Positive Persona”; “Change Your Vocabulary”; “Make a Transition.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Your role is not simply to receive feedback, sell designs, or win a battle. You are helping a team solve a problem and move forward.</li>\n<li>Give up the expectation of complete control. Stakeholders must understand and often represent or defend the work when you are absent.</li>\n<li>Separate yourself from the design: criticism of a screen is not necessarily criticism of you.</li>\n<li><strong>Lead with a YES:</strong> Start from openness to the concern or possibility, rather than reflexive rejection. This does <strong>not</strong> require agreeing that every change should be made.</li>\n<li>Project calm confidence rather than arrogance; be personable, authentic, and oriented toward others.</li>\n<li>Replace phrases such as “You're wrong,” “From a design perspective...,” and “I like/don't like...” with goal- and effectiveness-oriented language. Avoid unnecessary jargon.</li>\n<li>Greever introduces the transitional sequence <strong>Thank, Repeat, Prepare</strong> as a way to begin responding constructively.</li>\n</ul>\n</div>",
+          "text": "Book principle: Your role is not simply to receive feedback, sell designs, or win a battle. You are helping a team solve a problem and move forward. Give up the expectation of complete control. Stakeholders must understand and often represent or defend the work when you are absent. Separate yourself from the design: criticism of a screen is not necessarily criticism of you. Lead with a YES: Start from openness to the concern or possibility, rather than reflexive rejection. This does not require agreeing that every change should be made. Project calm confidence rather than arrogance; be personable, authentic, and oriented toward others. Replace phrases such as “You're wrong,” “From a design perspective...,” and “I like/don't like...” with goal- and effectiveness-oriented language. Avoid unnecessary jargon. Greever introduces the transitional sequence Thank, Repeat, Prepare as a way to begin responding constructively."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p>Confidence means explaining your reasoning and remaining open to new information. Defensiveness means treating feedback as a personal threat.</p>\n</div>",
+          "text": "Confidence means explaining your reasoning and remaining open to new information. Defensiveness means treating feedback as a personal threat."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>Instead of “That's bad UX”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I'm concerned that adding a third primary action will make the next step less clear. Could we compare that with the simpler option?”</p>\n</blockquote>\n<p><strong>Instead of “You don't understand the design”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I may not have explained the rationale clearly. Let me show how this supports the customer's task.”</p>\n</blockquote>\n<p><strong>Instead of a reflexive “No, that won't work”:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Yes, I see why that feature matters. Let's look at how to make it available without competing with the main task.”</p>\n</blockquote>\n<p><strong>Thank, Repeat, Prepare — an original application:</strong></p>\n<blockquote>\n<p>“Thanks for raising the concern. What I'm hearing is that the plan feels too complex for a first-time customer. Is that right? Let me walk through the reason we chose this version, and then we can compare simpler approaches.”</p>\n</blockquote>\n<p><strong>Why these work:</strong> They acknowledge input, identify the real issue, and create space for evidence and trade-offs.</p>\n</div>",
+          "text": "Instead of “That's bad UX”: Practice script: “I'm concerned that adding a third primary action will make the next step less clear. Could we compare that with the simpler option?” Instead of “You don't understand the design”: Practice script: “I may not have explained the rationale clearly. Let me show how this supports the customer's task.” Instead of a reflexive “No, that won't work”: Practice script: “Yes, I see why that feature matters. Let's look at how to make it available without competing with the main task.” Thank, Repeat, Prepare — an original application: “Thanks for raising the concern. What I'm hearing is that the plan feels too complex for a first-time customer. Is that right? Let me walk through the reason we chose this version, and then we can compare simpler approaches.” Why these work: They acknowledge input, identify the real issue, and create space for evidence and trade-offs."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Would you tell me more about what concerns you?</li><li>Is there something in the current design that is not meeting your objective?</li><li>What would a successful alternative need to preserve?</li></ul><h3>Questions to ask yourself</h3><ul><li>Am I defending my work as if it were my identity?</li><li>Have I acknowledged the valid part of the feedback before explaining a trade-off?</li><li>Is my wording collaborative, plain-language, and confident without being dismissive?</li></ul>",
+          "text": "Would you tell me more about what concerns you? Is there something in the current design that is not meeting your objective? What would a successful alternative need to preserve? Am I defending my work as if it were my identity? Have I acknowledged the valid part of the feedback before explaining a trade-off? Is my wording collaborative, plain-language, and confident without being dismissive?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Important nuance</h3><p>“Lead with yes” is a posture of receptiveness, not a promise to perform the request. Never say “yes” to cost, scope, deadlines, or accessibility compromises you cannot honestly support.</p>\n</div>",
+          "text": "“Lead with yes” is a posture of receptiveness, not a promise to perform the request. Never say “yes” to cost, scope, deadlines, or accessibility compromises you cannot honestly support."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Form a Response",
+      "summary": "Respond strategically: connect the design to a shared goal, represent the user, demonstrate effectiveness, and choose the right action to move the decision forward.",
+      "themes": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "source_sections": "“A UX Strategy for Responding”; “Appeal to a Nobler Motive”; “Represent the User”; “Demonstrate Effectiveness”; “Tactics Are Actions.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Greever&#x27;s three response strategies</h3><ol>\n<li><strong>Appeal to a nobler motive:</strong> Tie the design to an important shared business or product objective.</li>\n<li><strong>Represent the user:</strong> Explain the effect on a real user, their context, and their task.</li>\n<li><strong>Demonstrate effectiveness:</strong> Show why an approach is better than a realistic alternative rather than asking others to trust an assertion.</li>\n</ol>\n</div><div class=\"subsection\"><h3>Greever&#x27;s five response tactics</h3><table>\n<thead>\n<tr>\n<th>Tactic</th>\n<th>When to use</th>\n<th>Practice script</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Show a comparison</strong></td>\n<td>People disagree about the effect of a proposed change</td>\n<td>“Let's put both versions side by side and assess which better supports the key task.”</td>\n</tr>\n<tr>\n<td><strong>Propose an alternative</strong></td>\n<td>The concern is real but the requested solution creates a different problem</td>\n<td>“Could we meet the same need by placing a shortcut in the account menu rather than adding another homepage banner?”</td>\n</tr>\n<tr>\n<td><strong>Give them a choice</strong></td>\n<td>Multiple defensible options involve explicit trade-offs</td>\n<td>“Option A prioritizes speed; option B adds reassurance. Which outcome matters more for this release?”</td>\n</tr>\n<tr>\n<td><strong>Ask others to weigh in</strong></td>\n<td>Another person has crucial evidence or expertise</td>\n<td>“Could we hear from support about the complaints they've seen, and from engineering about the implementation cost?”</td>\n</tr>\n<tr>\n<td><strong>Postpone the decision</strong></td>\n<td>Evidence is insufficient or the necessary decision-maker is absent</td>\n<td>“We're missing evidence about which users need this. Let's test both approaches and decide on Thursday.”</td>\n</tr>\n</tbody>\n</table>\n</div>",
+          "text": "Appeal to a nobler motive: Tie the design to an important shared business or product objective. Represent the user: Explain the effect on a real user, their context, and their task. Demonstrate effectiveness: Show why an approach is better than a realistic alternative rather than asking others to trust an assertion. Tactic When to use Practice script Show a comparison People disagree about the effect of a proposed change “Let's put both versions side by side and assess which better supports the key task.” Propose an alternative The concern is real but the requested solution creates a different problem “Could we meet the same need by placing a shortcut in the account menu rather than adding another homepage banner?” Give them a choice Multiple defensible options involve explicit trade-offs “Option A prioritizes speed; option B adds reassurance. Which outcome matters more for this release?” Ask others to weigh in Another person has crucial evidence or expertise “Could we hear from support about the complaints they've seen, and from engineering about the implementation cost?” Postpone the decision Evidence is insufficient or the necessary decision-maker is absent “We're missing evidence about which users need this. Let's test both approaches and decide on Thursday.”"
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><p><strong>A strategy tells you what argument matters; a tactic tells you what to do next.</strong> A comparison without an evaluation criterion is just two pictures. A compelling argument without an actionable decision can leave the team stuck.</p>\n</div>",
+          "text": "A strategy tells you what argument matters; a tactic tells you what to do next. A comparison without an evaluation criterion is just two pictures. A compelling argument without an actionable decision can leave the team stuck."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>Complete example</h3><p><strong>Scenario:</strong> A client requests an automatically rotating carousel on the homepage.</p>\n<blockquote>\n<p><strong>Practice script:</strong> “I understand the aim is to give more campaigns visibility. My concern is whether customers will see the most important offer before it rotates. Rather than decide from preference alone, I'd suggest two versions: one focused message with secondary links, and one carousel. We can assess the options against campaign discoverability and task completion. Would that be a useful way to make the call?”</p>\n</blockquote>\n<p><strong>Why it works:</strong> It acknowledges the business goal, considers the user, offers a visible comparison, and proposes a decision method. It does not pretend the outcome is already proven.</p>\n</div>",
+          "text": "Scenario: A client requests an automatically rotating carousel on the homepage. Practice script: “I understand the aim is to give more campaigns visibility. My concern is whether customers will see the most important offer before it rotates. Rather than decide from preference alone, I'd suggest two versions: one focused message with secondary links, and one carousel. We can assess the options against campaign discoverability and task completion. Would that be a useful way to make the call?” Why it works: It acknowledges the business goal, considers the user, offers a visible comparison, and proposes a decision method. It does not pretend the outcome is already proven."
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Which outcome should we use to compare these options?</li><li>Would seeing the two alternatives side by side help?</li><li>Could engineering or customer support clarify this trade-off?</li><li>What information is missing, and when can we decide?</li></ul><h3>Questions to ask yourself</h3><ul><li>Am I using a relevant strategy: business outcome, user impact, or demonstrated effectiveness?</li><li>Should I compare, offer an alternative, give a choice, ask another expert, or defer?</li><li>If we postpone, have I named the owner, needed evidence, and next decision date?</li></ul>",
+          "text": "Which outcome should we use to compare these options? Would seeing the two alternatives side by side help? Could engineering or customer support clarify this trade-off? What information is missing, and when can we decide? Am I using a relevant strategy: business outcome, user impact, or demonstrated effectiveness? Should I compare, offer an alternative, give a choice, ask another expert, or defer? If we postpone, have I named the owner, needed evidence, and next decision date?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Common mistakes</h3><ul>\n<li>Citing “best practices” without identifying the context or supporting evidence.</li>\n<li>Treating a stakeholder's business priority as unimportant.</li>\n<li>Showing multiple alternatives but hiding the real trade-offs.</li>\n<li>“Postponing” without naming an owner, evidence to collect, and a date.</li>\n</ul>\n<hr />\n</div>",
+          "text": "Citing “best practices” without identifying the context or supporting evidence. Treating a stakeholder's business priority as unimportant. Showing multiple alternatives but hiding the real trade-offs. “Postponing” without naming an owner, evidence to collect, and a date."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Choose a Message",
+      "summary": "Select the explanation that is most relevant and defensible in the conversation. Greever groups useful design arguments into Business, Design, Research, and Limitations.",
+      "themes": [
+        4,
+        8
+      ],
+      "source_sections": "“Business”; “Design”; “Research”; “Limitations”; all twelve named subsections.",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>The twelve messages in the book</h3><table>\n<thead>\n<tr>\n<th>Category</th>\n<th>Message from Greever</th>\n<th>What to communicate</th>\n<th>Original practical phrasing</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Business</td>\n<td>Helps achieve a goal</td>\n<td>Connection to an agreed outcome</td>\n<td>“This supports our goal of helping customers complete checkout.”</td>\n</tr>\n<tr>\n<td>Business</td>\n<td>Facilitates a use case</td>\n<td>Support for a particular task or scenario</td>\n<td>“A returning customer can repeat their order without re-entering the details.”</td>\n</tr>\n<tr>\n<td>Business</td>\n<td>Communicates branding</td>\n<td>Alignment with brand identity and expectations</td>\n<td>“This tone reinforces the approachable service experience the brand promises.”</td>\n</tr>\n<tr>\n<td>Design</td>\n<td>Uses a common pattern</td>\n<td>Familiarity and learned conventions</td>\n<td>“People are likely to recognize this search icon because they've encountered it in similar interfaces.”</td>\n</tr>\n<tr>\n<td>Design</td>\n<td>Draws the user's attention</td>\n<td>Appropriate hierarchy and emphasis</td>\n<td>“We emphasize one next step so customers don't have to guess which action matters most.”</td>\n</tr>\n<tr>\n<td>Design</td>\n<td>Creates a flow for the user</td>\n<td>Logical sequencing and reduced friction</td>\n<td>“The steps follow the order in which customers need to provide the information.”</td>\n</tr>\n<tr>\n<td>Research</td>\n<td>Validated by data</td>\n<td>Evidence from analytics or measured outcomes</td>\n<td>“Our analytics show where people abandon the flow; this change is intended to address that point.”</td>\n</tr>\n<tr>\n<td>Research</td>\n<td>Revealed in testing</td>\n<td>Observed user behavior</td>\n<td>“In testing, participants missed the secondary link; that's why we changed its placement.”</td>\n</tr>\n<tr>\n<td>Research</td>\n<td>Supported by other research</td>\n<td>Relevant external research, with appropriate applicability</td>\n<td>“This pattern is supported by research on recognition, although we should verify it with our users.”</td>\n</tr>\n<tr>\n<td>Limitations</td>\n<td>Not enough resources</td>\n<td>Time, people, budget, or scope constraints</td>\n<td>“We can support this release with the current budget; the advanced version would need additional work.”</td>\n</tr>\n<tr>\n<td>Limitations</td>\n<td>Limited by technology</td>\n<td>Actual system constraints</td>\n<td>“The service cannot update that value instantly, so we need a clear loading state.”</td>\n</tr>\n<tr>\n<td>Limitations</td>\n<td>Complies with a standard</td>\n<td>Accessibility, platform, policy, or other applicable standard</td>\n<td>“We need to retain a visible focus indicator for keyboard navigation.”</td>\n</tr>\n</tbody>\n</table>\n</div><div class=\"subsection\"><h3>How to choose the message</h3><ul>\n<li>Start with the stakeholder's actual concern and the agreed project goals.</li>\n<li>Use the <strong>strongest true reason</strong>, not every possible justification.</li>\n<li>Distinguish <strong>evidence</strong> from <strong>expectation</strong>. “We expect it will improve completion” is different from “We measured improved completion.”</li>\n<li>Explain constraints without making them sound like excuses; offer options.</li>\n<li>Support unfamiliar terms with a plain-language explanation.</li>\n</ul>\n</div>",
+          "text": "Category Message from Greever What to communicate Original practical phrasing Business Helps achieve a goal Connection to an agreed outcome “This supports our goal of helping customers complete checkout.” Business Facilitates a use case Support for a particular task or scenario “A returning customer can repeat their order without re-entering the details.” Business Communicates branding Alignment with brand identity and expectations “This tone reinforces the approachable service experience the brand promises.” Design Uses a common pattern Familiarity and learned conventions “People are likely to recognize this search icon because they've encountered it in similar interfaces.” Design Draws the user's attention Appropriate hierarchy and emphasis “We emphasize one next step so customers don't have to guess which action matters most.” Design Creates a flow for the user Logical sequencing and reduced friction “The steps follow the order in which customers need to provide the information.” Research Validated by data Evidence from analytics or measured outcomes “Our analytics show where people abandon the flow; this change is intended to address that point.” Research Revealed in testing Observed user behavior “In testing, participants missed the secondary link; that's why we changed its placement.” Research Supported by other research Relevant external research, with appropriate applicability “This pattern is supported by research on recognition, although we should verify it with our users.” Limitations Not enough resources Time, people, budget, or scope constraints “We can support this release with the current budget; the advanced version would need additional work.” Limitations Limited by technology Actual system constraints “The service cannot update that value instantly, so we need a clear loading state.” Limitations Complies with a standard Accessibility, platform, policy, or other applicable standard “We need to retain a visible focus indicator for keyboard navigation.” Start with the stakeholder's actual concern and the agreed project goals. Use the strongest true reason , not every possible justification. Distinguish evidence from expectation . “We expect it will improve completion” is different from “We measured improved completion.” Explain constraints without making them sound like excuses; offer options. Support unfamiliar terms with a plain-language explanation."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><h3>Perspective to adopt</h3><p>Choose the rationale that directly addresses this stakeholder’s concern, and confirm that the evidence or limitation is real. An argument is useful because it is relevant and supportable, not because it sounds authoritative.</p>\n</div>",
+          "text": "Choose the rationale that directly addresses this stakeholder’s concern, and confirm that the evidence or limitation is real. An argument is useful because it is relevant and supportable, not because it sounds authoritative."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>Situations and scripts</h3><p><strong>When a client wants more branding:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I agree the brand needs to come through more clearly. Would you say the bigger issue is the tone and imagery, or that the company doesn't feel recognizable? Those would lead us to different changes.”</p>\n</blockquote>\n<p><strong>When you have user testing results:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “We observed that four of six test participants overlooked this action. That's a signal worth investigating, not proof that every customer will struggle. I recommend making the label clearer and testing the revision.”</p>\n</blockquote>\n<p><strong>When there is an engineering constraint:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Real-time updates aren't supported by the current integration. We can either show a clear refresh state now or plan the additional integration work. Which constraint should we optimize for?”</p>\n</blockquote>\n<p><strong>When research is unavailable:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “This is our design hypothesis, based on a familiar interaction pattern. We haven't validated it with this audience yet, so I'd prefer to test it before making a strong performance claim.”</p>\n</blockquote>\n</div>",
+          "text": "When a client wants more branding: Practice script: “I agree the brand needs to come through more clearly. Would you say the bigger issue is the tone and imagery, or that the company doesn't feel recognizable? Those would lead us to different changes.” When you have user testing results: Practice script: “We observed that four of six test participants overlooked this action. That's a signal worth investigating, not proof that every customer will struggle. I recommend making the label clearer and testing the revision.” When there is an engineering constraint: Practice script: “Real-time updates aren't supported by the current integration. We can either show a clear refresh state now or plan the additional integration work. Which constraint should we optimize for?” When research is unavailable: Practice script: “This is our design hypothesis, based on a familiar interaction pattern. We haven't validated it with this audience yet, so I'd prefer to test it before making a strong performance claim.”"
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Is the primary concern a business goal, user flow, brand, evidence, or limitation?</li><li>What research or data do we actually have for this audience?</li><li>Which implementation or compliance constraints apply?</li><li>What result would distinguish these two approaches?</li></ul><h3>Questions to ask yourself</h3><ul><li>Which of the twelve messages is both relevant and genuinely supported?</li><li>Am I presenting a design hypothesis as though it were measured proof?</li><li>Can I explain the constraint and offer a choice rather than simply saying no?</li></ul>",
+          "text": "Is the primary concern a business goal, user flow, brand, evidence, or limitation? What research or data do we actually have for this audience? Which implementation or compliance constraints apply? What result would distinguish these two approaches? Which of the twelve messages is both relevant and genuinely supported? Am I presenting a design hypothesis as though it were measured proof? Can I explain the constraint and offer a choice rather than simply saying no?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Important nuance</h3><p>The twelve messages are <strong>reasoning categories</strong>, not magic sentences. Each is persuasive only if it is accurate and relevant. Standards must be named correctly; research must actually support the claim.</p>\n<hr />\n</div>",
+          "text": "The twelve messages are reasoning categories , not magic sentences. Each is persuasive only if it is accurate and relevant. Standards must be named correctly; research must actually support the claim."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Lock In Agreement",
+      "summary": "A strong explanation is incomplete until the team knows what it has agreed to do next. Secure explicit support for moving forward, even when not everyone prefers every detail.",
+      "themes": [
+        2,
+        4,
+        6
+      ],
+      "source_sections": "“From IDEA to IDEAL”; “Be Direct”; “Highlight the Benefits or Risks”; “Force Their Hand”; “Putting It All Together.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>The IDEAL response</h3><p>Greever's framework combines these stages:</p>\n<ul>\n<li><strong>I — Identify the problem:</strong> Briefly re-establish the issue.</li>\n<li><strong>D — Describe your solution:</strong> Explain the proposed response to the issue.</li>\n<li><strong>E — Empathize with the user:</strong> Make the user impact concrete.</li>\n<li><strong>A — Appeal to the business:</strong> Explain its relevance to project or organizational goals.</li>\n<li><strong>L — Lock in agreement:</strong> Directly ask for a decision or support.</li>\n</ul>\n</div>",
+          "text": "Greever's framework combines these stages: I — Identify the problem: Briefly re-establish the issue. D — Describe your solution: Explain the proposed response to the issue. E — Empathize with the user: Make the user impact concrete. A — Appeal to the business: Explain its relevance to project or organizational goals. L — Lock in agreement: Directly ask for a decision or support."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><h3>Perspective to adopt</h3><p>Support for moving forward is different from unanimous preference for every design detail. Make the reason and decision explicit, and invite meaningful objections rather than treating silence as approval.</p>\n</div>",
+          "text": "Support for moving forward is different from unanimous preference for every design detail. Make the reason and decision explicit, and invite meaningful objections rather than treating silence as approval."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>One complete example</h3><p><strong>Scenario:</strong> A stakeholder wants every product benefit on the first screen.</p>\n<blockquote>\n<p><strong>Practice script — original application of IDEAL:</strong></p>\n<p><strong>Identify:</strong> “Our problem is that new customers struggle to identify the product's main benefit.”</p>\n<p><strong>Describe:</strong> “We're proposing a single clear headline with supporting benefits lower on the page.”</p>\n<p><strong>Empathize:</strong> “That lets first-time visitors understand the offer before deciding whether to explore details.”</p>\n<p><strong>Appeal:</strong> “It supports our goal of getting qualified visitors to the product explanation and signup path.”</p>\n<p><strong>Lock:</strong> “Can we proceed with this hierarchy for the next prototype, and evaluate it with customers before final approval?”</p>\n</blockquote>\n</div><div class=\"subsection\"><h3>Direct ways to close</h3><p><strong>When alignment seems strong:</strong></p>\n<blockquote>\n<p>“Are we aligned to move forward with option A?”</p>\n</blockquote>\n<p><strong>When the group is drifting to another topic:</strong></p>\n<blockquote>\n<p>“Before we move on, can we confirm which version we're implementing?”</p>\n</blockquote>\n<p><strong>When people have different preferences:</strong></p>\n<blockquote>\n<p>“I hear that we don't all prefer the same visual treatment. Can we agree to proceed with this version for testing, while recording the unresolved concern?”</p>\n</blockquote>\n<p><strong>When authority is unclear:</strong></p>\n<blockquote>\n<p>“Who needs to approve this decision, and what information would they need?”</p>\n</blockquote>\n</div>",
+          "text": "Scenario: A stakeholder wants every product benefit on the first screen. Practice script — original application of IDEAL: Identify: “Our problem is that new customers struggle to identify the product's main benefit.” Describe: “We're proposing a single clear headline with supporting benefits lower on the page.” Empathize: “That lets first-time visitors understand the offer before deciding whether to explore details.” Appeal: “It supports our goal of getting qualified visitors to the product explanation and signup path.” Lock: “Can we proceed with this hierarchy for the next prototype, and evaluate it with customers before final approval?” When alignment seems strong: “Are we aligned to move forward with option A?” When the group is drifting to another topic: “Before we move on, can we confirm which version we're implementing?” When people have different preferences: “I hear that we don't all prefer the same visual treatment. Can we agree to proceed with this version for testing, while recording the unresolved concern?” When authority is unclear: “Who needs to approve this decision, and what information would they need?”"
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Can we confirm the problem and intended user outcome?</li><li>Do we agree this direction is worth prototyping or testing?</li><li>What condition would need to be met before full approval?</li><li>Are there any unresolved objections that block us moving forward?</li></ul><h3>Questions to ask yourself</h3><ul><li>Did I cover the IDEAL sequence without turning it into a mechanical speech?</li><li>Am I asking for a clear decision rather than merely nods?</li><li>Am I distinguishing permission to test from approval to implement?</li></ul>",
+          "text": "Can we confirm the problem and intended user outcome? Do we agree this direction is worth prototyping or testing? What condition would need to be met before full approval? Are there any unresolved objections that block us moving forward? Did I cover the IDEAL sequence without turning it into a mechanical speech? Am I asking for a clear decision rather than merely nods? Am I distinguishing permission to test from approval to implement?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Important nuance</h3><p>Greever discusses directness and highlighting benefits or risks to gain agreement. <strong>Supplement:</strong> Avoid using urgency or rhetorical pressure to manufacture consent. Meaningful agreement requires space for objections, an identified decision-maker, and a clear distinction between approval, conditional approval, and permission to test.</p>\n</div>",
+          "text": "Greever discusses directness and highlighting benefits or risks to gain agreement. Supplement: Avoid using urgency or rhetorical pressure to manufacture consent. Meaningful agreement requires space for objections, an identified decision-maker, and a clear distinction between approval, conditional approval, and permission to test."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Follow Up Afterward",
+      "summary": "The design conversation does not end when the meeting ends. Follow-up solidifies decisions, reduces confusion, and sustains stakeholder trust.",
+      "themes": [
+        6,
+        7
+      ],
+      "source_sections": "“The Meeting After the Meeting”; “Follow Up Fast”; “Apply Filters”; “Seek Out Individuals”; “Do Something, Even If It's Wrong.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Follow up quickly—Greever favors within an hour where practical, and at least within a day.</li>\n<li>Capture decisions and relevant feedback while they are fresh; make the record visible to the team.</li>\n<li>Apply judgment to filter tangents and speculative comments. Not everything spoken in a meeting deserves equal weight in the follow-up.</li>\n<li>Meet with individuals when there are unresolved concerns or relationships that need attention.</li>\n<li>Keep work moving rather than waiting indefinitely for a perfect process or universal enthusiasm.</li>\n</ul>\n</div><div class=\"subsection\"><h3>What a good follow-up contains</h3><ul>\n<li><strong>Decision:</strong> exactly what was approved, rejected, or deferred.</li>\n<li><strong>Rationale:</strong> why, in one or two sentences.</li>\n<li><strong>Unresolved questions:</strong> what is unknown and how it will be resolved.</li>\n<li><strong>Actions:</strong> owner and due date.</li>\n<li><strong>Evidence or artifacts:</strong> links to designs, findings, or tests.</li>\n<li><strong>Review point:</strong> next meeting, milestone, or decision trigger.</li>\n</ul>\n</div>",
+          "text": "Book principle: Follow up quickly—Greever favors within an hour where practical, and at least within a day. Capture decisions and relevant feedback while they are fresh; make the record visible to the team. Apply judgment to filter tangents and speculative comments. Not everything spoken in a meeting deserves equal weight in the follow-up. Meet with individuals when there are unresolved concerns or relationships that need attention. Keep work moving rather than waiting indefinitely for a perfect process or universal enthusiasm. Decision: exactly what was approved, rejected, or deferred. Rationale: why, in one or two sentences. Unresolved questions: what is unknown and how it will be resolved. Actions: owner and due date. Evidence or artifacts: links to designs, findings, or tests. Review point: next meeting, milestone, or decision trigger."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><h3>Perspective to adopt</h3><p>The meeting is only part of the conversation. People may raise concerns afterward, and an accurate recap prevents important agreements, objections, and assignments from being lost.</p>\n</div>",
+          "text": "The meeting is only part of the conversation. People may raise concerns afterward, and an accurate recap prevents important agreements, objections, and assignments from being lost."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>Written meeting recap:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Thanks for the discussion today. We agreed to use the simplified navigation for the next prototype. The open question is whether returning users need a shortcut. I'll prepare that variant by Tuesday; Maya will confirm implementation feasibility by Wednesday. We'll make the final decision after the usability session. Please flag any inaccuracies in this summary by tomorrow.”</p>\n</blockquote>\n<p><strong>One-on-one after an unresolved objection:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I noticed you had concerns about the navigation but we ran out of time. I'd like to understand the issue before we proceed. What felt most risky to you?”</p>\n</blockquote>\n<p><strong>When feedback was merely exploratory:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “We discussed the possibility of adding a comparison chart; no decision was made on that. We'll revisit it only if research shows customers need it.”</p>\n</blockquote>\n</div>",
+          "text": "Written meeting recap: Practice script: “Thanks for the discussion today. We agreed to use the simplified navigation for the next prototype. The open question is whether returning users need a shortcut. I'll prepare that variant by Tuesday; Maya will confirm implementation feasibility by Wednesday. We'll make the final decision after the usability session. Please flag any inaccuracies in this summary by tomorrow.” One-on-one after an unresolved objection: Practice script: “I noticed you had concerns about the navigation but we ran out of time. I'd like to understand the issue before we proceed. What felt most risky to you?” When feedback was merely exploratory: Practice script: “We discussed the possibility of adding a comparison chart; no decision was made on that. We'll revisit it only if research shows customers need it.”"
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Does this summary accurately capture our decision?</li><li>Which concerns remain unresolved?</li><li>Who owns each next action, and by when?</li><li>Would a brief one-to-one discussion help clarify anything that was not raised in the group?</li></ul><h3>Questions to ask yourself</h3><ul><li>Did I follow up promptly while details were fresh?</li><li>Have I separated firm decisions from ideas raised in passing?</li><li>Am I preserving material objections honestly rather than editing for artificial agreement?</li></ul>",
+          "text": "Does this summary accurately capture our decision? Which concerns remain unresolved? Who owns each next action, and by when? Would a brief one-to-one discussion help clarify anything that was not raised in the group? Did I follow up promptly while details were fresh? Have I separated firm decisions from ideas raised in passing? Am I preserving material objections honestly rather than editing for artificial agreement?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Nuance</h3><p>Filtering out inconsequential remarks is useful, but <strong>do not silently erase material objections, safety or accessibility concerns, change requests, or agreements</strong>. A decision record should be truthful, not a tool for manipulating consensus.</p>\n<hr />\n</div>",
+          "text": "Filtering out inconsequential remarks is useful, but do not silently erase material objections, safety or accessibility concerns, change requests, or agreements . A decision record should be truthful, not a tool for manipulating consensus."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Dealing with Changes",
+      "summary": "Resistance to a design can reveal misunderstanding, a better solution, an unmet stakeholder need, a need to be heard, or real disagreement. Treat changes as part of collaboration while managing trust, accountability, and expectations.",
+      "themes": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "source_sections": "“What's Really Going On?”; “Making Lemonade”; “The Bank Account of Trust”; “When You're Wrong”; “Managing Expectations.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> A requested change is not always evidence that a stakeholder is unreasonable. First investigate what is really happening.</li>\n<li>Possibilities identified by Greever include <strong>misunderstanding; your design not being the best solution; an unmet need; apparently unreasonable demands; and wanting assurance of being heard</strong>.</li>\n<li>A change can uncover a different problem and lead to a better approach.</li>\n<li>Greever uses the metaphor of a <strong>bank account of trust</strong>: relationships require deposits over time, and conflict draws on that balance.</li>\n<li>Acknowledge mistakes directly and move toward solutions rather than defending your ego or looking for someone to blame.</li>\n<li>Set and reset expectations about approach, delivery, limitations, and timing.</li>\n</ul>\n</div>",
+          "text": "Book principle: A requested change is not always evidence that a stakeholder is unreasonable. First investigate what is really happening. Possibilities identified by Greever include misunderstanding; your design not being the best solution; an unmet need; apparently unreasonable demands; and wanting assurance of being heard . A change can uncover a different problem and lead to a better approach. Greever uses the metaphor of a bank account of trust : relationships require deposits over time, and conflict draws on that balance. Acknowledge mistakes directly and move toward solutions rather than defending your ego or looking for someone to blame. Set and reset expectations about approach, delivery, limitations, and timing."
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><h3>Perspective to adopt</h3><p>A requested change may reflect misunderstanding, a missed need, or evidence that your solution can improve. Investigate before resisting, take responsibility when warranted, and reset delivery expectations clearly.</p>\n</div>",
+          "text": "A requested change may reflect misunderstanding, a missed need, or evidence that your solution can improve. Investigate before resisting, take responsibility when warranted, and reset delivery expectations clearly."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>When the client's request contradicts a previous decision:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “This seems different from what we agreed last week. Has the goal changed, or have we learned something new that means we should revisit the decision?”</p>\n</blockquote>\n<p><strong>When the client might be right:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “You raised something I hadn't considered. In this situation the current design may create unnecessary steps. I'd like to revise it and show you the result.”</p>\n</blockquote>\n<p><strong>When the client has an unmet need:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “It sounds as if the main need is quick access to reporting. Does that need to be prominent for every customer, or do you personally need a reliable shortcut?”</p>\n</blockquote>\n<p><strong>When a client repeats the same demand:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I want to be sure I'm not missing something, because this has come up a few times. What would need to change for you to feel confident that this requirement is addressed?”</p>\n</blockquote>\n<p><strong>When you made a mistake:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “I missed the requirement for keyboard navigation in this interaction. That was my mistake. I'll correct the prototype, run a keyboard check, and share the revised version by Thursday.”</p>\n</blockquote>\n<p><strong>When a change affects project scope:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “We can make that change. It adds a new account-management flow, so I'd like to show the effect on time and priorities before we commit. We can either exchange it for another item in this release or adjust the schedule.”</p>\n</blockquote>\n</div>",
+          "text": "When the client's request contradicts a previous decision: Practice script: “This seems different from what we agreed last week. Has the goal changed, or have we learned something new that means we should revisit the decision?” When the client might be right: Practice script: “You raised something I hadn't considered. In this situation the current design may create unnecessary steps. I'd like to revise it and show you the result.” When the client has an unmet need: Practice script: “It sounds as if the main need is quick access to reporting. Does that need to be prominent for every customer, or do you personally need a reliable shortcut?” When a client repeats the same demand: Practice script: “I want to be sure I'm not missing something, because this has come up a few times. What would need to change for you to feel confident that this requirement is addressed?” When you made a mistake: Practice script: “I missed the requirement for keyboard navigation in this interaction. That was my mistake. I'll correct the prototype, run a keyboard check, and share the revised version by Thursday.” When a change affects project scope: Practice script: “We can make that change. It adds a new account-management flow, so I'd like to show the effect on time and priorities before we commit. We can either exchange it for another item in this release or adjust the schedule.”"
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>Has the goal changed, or have we learned something new?</li><li>Which need is not being met by the current approach?</li><li>What is the consequence of this change for scope and timing?</li><li>If we revise this, what should remain fixed?</li></ul><h3>Questions to ask yourself</h3><ul><li>Could my existing design actually be wrong or incomplete?</li><li>Have I acknowledged any genuine mistakes and stated a correction?</li><li>Am I explaining expectations about approach, timing, and dependencies?</li></ul>",
+          "text": "Has the goal changed, or have we learned something new? Which need is not being met by the current approach? What is the consequence of this change for scope and timing? If we revise this, what should remain fixed? Could my existing design actually be wrong or incomplete? Have I acknowledged any genuine mistakes and stated a correction? Am I explaining expectations about approach, timing, and dependencies?"
+        },
+        {
+          "id": "nuances",
+          "title": "Nuances & cautions",
+          "html": "<div class=\"subsection\"><h3>Important nuance</h3><p>Greever encourages ownership and action over blame. <strong>Supplement:</strong> Owning your actual mistakes is different from accepting false responsibility for systemic failures or undocumented scope. Be accountable, factual, and transparent about dependencies.</p>\n</div>",
+          "text": "Greever encourages ownership and action over blame. Supplement: Owning your actual mistakes is different from accepting false responsibility for systemic failures or undocumented scope. Be accountable, factual, and transparent about dependencies."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "How Executives Can Help Designers",
+      "summary": "Communication is a shared responsibility. Stakeholders and leaders can make better design possible by trusting expertise, giving designers information and authority, and providing useful feedback.",
+      "themes": [
+        1,
+        7,
+        8
+      ],
+      "source_sections": "“Realize We Have Expertise in This Area”; “Prioritize Our Needs”; “Authorize the Entire Team to Move Quickly”; “Recognize That We Are People Too”; “Ten Tips for Working with Designers”; “Design Project Checklist.”",
+      "sections": [
+        {
+          "id": "principles",
+          "title": "Key principles & frameworks",
+          "html": "<div class=\"subsection\"><h3>Key points to remember</h3><ul>\n<li><strong>Book principle:</strong> Design expertise deserves consideration even when the outcome is visible and everyone has an opinion.</li>\n<li>Leaders should provide goals, research access, resources, and constraints needed to solve the right problem.</li>\n<li>Give teams appropriate decision-making authority to avoid unnecessary delays.</li>\n<li>Critique the design's effectiveness, not the designer's worth or taste.</li>\n<li>Greever's project checklist covers <strong>management vision and goals; users/customers; workflow and communication; access to information and people; and design and technical requirements</strong>.</li>\n<li>Beginner designers can use the chapter to understand what they should <strong>request from clients</strong>, even without executive authority.</li>\n</ul>\n</div><div class=\"subsection\"><h3>Project-start questions adapted for beginners</h3><ol>\n<li>What is this product or project for, and why now?</li>\n<li>What outcome matters most, and how will success be evaluated?</li>\n<li>Who is the main user, and what problem are they trying to solve?</li>\n<li>What research and existing product data can we access?</li>\n<li>Who makes design decisions, and who needs to be consulted?</li>\n<li>What are the timeline, budget, implementation, and legal/accessibility constraints?</li>\n<li>What standards, design systems, or brand guidelines already apply?</li>\n<li>How will feedback, decisions, changes, and approvals be communicated?</li>\n</ol>\n<hr />\n</div>",
+          "text": "Book principle: Design expertise deserves consideration even when the outcome is visible and everyone has an opinion. Leaders should provide goals, research access, resources, and constraints needed to solve the right problem. Give teams appropriate decision-making authority to avoid unnecessary delays. Critique the design's effectiveness, not the designer's worth or taste. Greever's project checklist covers management vision and goals; users/customers; workflow and communication; access to information and people; and design and technical requirements . Beginner designers can use the chapter to understand what they should request from clients , even without executive authority. What is this product or project for, and why now? What outcome matters most, and how will success be evaluated? Who is the main user, and what problem are they trying to solve? What research and existing product data can we access? Who makes design decisions, and who needs to be consulted? What are the timeline, budget, implementation, and legal/accessibility constraints? What standards, design systems, or brand guidelines already apply? How will feedback, decisions, changes, and approvals be communicated?"
+        },
+        {
+          "id": "perspective",
+          "title": "How to think",
+          "html": "<div class=\"subsection\"><h3>Perspective to adopt</h3><p>Designers and executives have complementary responsibilities. High-quality decisions require clearly communicated goals, access to users and evidence, appropriate decision authority, and useful feedback.</p>\n</div>",
+          "text": "Designers and executives have complementary responsibilities. High-quality decisions require clearly communicated goals, access to users and evidence, appropriate decision authority, and useful feedback."
+        },
+        {
+          "id": "scripts",
+          "title": "What to say",
+          "html": "<div class=\"subsection\"><h3>What to say, when, and why</h3><p><strong>Before starting a project:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “To design the right solution, I need to understand the business goal, who we're serving, what we know about their problems, and any technical or brand constraints. Who can help me gather that information?”</p>\n</blockquote>\n<p><strong>When blocked by missing research or access:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “The design decision depends on how customers currently use this flow. Do we have analytics, support feedback, or a way to speak with users before we choose an approach?”</p>\n</blockquote>\n<p><strong>When decisions keep escalating unnecessarily:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “Could we agree on which decisions the design team can make directly, which need product approval, and which require executive sign-off? That would help us avoid delays.”</p>\n</blockquote>\n<p><strong>When requesting actionable feedback:</strong></p>\n<blockquote>\n<p><strong>Practice script:</strong> “It would help most if you could tell me which business or customer need you think this design isn't meeting, rather than only whether you like its appearance.”</p>\n</blockquote>\n</div>",
+          "text": "Before starting a project: Practice script: “To design the right solution, I need to understand the business goal, who we're serving, what we know about their problems, and any technical or brand constraints. Who can help me gather that information?” When blocked by missing research or access: Practice script: “The design decision depends on how customers currently use this flow. Do we have analytics, support feedback, or a way to speak with users before we choose an approach?” When decisions keep escalating unnecessarily: Practice script: “Could we agree on which decisions the design team can make directly, which need product approval, and which require executive sign-off? That would help us avoid delays.” When requesting actionable feedback: Practice script: “It would help most if you could tell me which business or customer need you think this design isn't meeting, rather than only whether you like its appearance.”"
+        },
+        {
+          "id": "questions",
+          "title": "Questions to consider",
+          "html": "<p class=\"section-intro\">Choose questions relevant to the situation; these are original teaching prompts, not a questionnaire you must follow.</p><h3>Questions to ask the client</h3><ul><li>What user research and customer evidence can the team access?</li><li>Who can make which design decisions without escalation?</li><li>Are project goals, requirements, and implementation constraints documented?</li><li>What feedback would help us evaluate whether the design works?</li></ul><h3>Questions to ask yourself</h3><ul><li>Do we have a clear management vision and measurable goals?</li><li>Are we missing people, information, resources, or decision authority?</li><li>Have I asked for feedback on effectiveness rather than personal taste?</li></ul>",
+          "text": "What user research and customer evidence can the team access? Who can make which design decisions without escalation? Are project goals, requirements, and implementation constraints documented? What feedback would help us evaluate whether the design works? Do we have a clear management vision and measurable goals? Are we missing people, information, resources, or decision authority? Have I asked for feedback on effectiveness rather than personal taste?"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": 1,
+      "title": "Understanding Clients & Stakeholders",
+      "summary": "Perspectives, incentives, influence, trust, and collaborative relationships.",
+      "refs": [
+        [
+          2,
+          "perspective",
+          "Understand why stakeholders respond as they do"
+        ],
+        [
+          2,
+          "principles",
+          "Identify influencers and professional priorities"
+        ],
+        [
+          11,
+          "principles",
+          "Understand what executives and teams need to contribute"
+        ],
+        [
+          5,
+          "perspective",
+          "Separate your ego from professional collaboration"
+        ],
+        [
+          1,
+          "principles",
+          "Recognize that communication shapes design outcomes"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Preparing & Facilitating Meetings",
+      "summary": "Set context, anticipate objections, keep reviews focused, and invite useful input.",
+      "refs": [
+        [
+          3,
+          "principles",
+          "Prepare a useful meeting, not just a presentation"
+        ],
+        [
+          3,
+          "scripts",
+          "Open the review with a specific decision"
+        ],
+        [
+          3,
+          "questions",
+          "Clarify the goal and attendees"
+        ],
+        [
+          4,
+          "principles",
+          "Listen productively during the conversation"
+        ],
+        [
+          8,
+          "scripts",
+          "Move from discussion to a clear decision"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Listening & Understanding Feedback",
+      "summary": "Ask better questions, uncover underlying needs, and avoid premature defense.",
+      "refs": [
+        [
+          4,
+          "principles",
+          "Distinguish feedback from the underlying problem"
+        ],
+        [
+          4,
+          "scripts",
+          "Repeat and rephrase concerns"
+        ],
+        [
+          4,
+          "questions",
+          "Clarify what the client actually means"
+        ],
+        [
+          2,
+          "perspective",
+          "Consider a stakeholder’s viewpoint"
+        ],
+        [
+          10,
+          "principles",
+          "Explore why a change is being requested"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Explaining & Justifying Design Decisions",
+      "summary": "Explain user impact, business goals, comparisons, and relevant evidence.",
+      "refs": [
+        [
+          1,
+          "principles",
+          "Use the Big Three design questions"
+        ],
+        [
+          6,
+          "principles",
+          "Choose a response strategy and tactic"
+        ],
+        [
+          7,
+          "principles",
+          "Select among twelve evidence and rationale messages"
+        ],
+        [
+          7,
+          "scripts",
+          "Explain constraints without unsupported claims"
+        ],
+        [
+          8,
+          "principles",
+          "Connect the rationale to IDEAL"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Handling Disagreement & Difficult Conversations",
+      "summary": "Manage objections and defensiveness while keeping attention on the goal.",
+      "refs": [
+        [
+          5,
+          "principles",
+          "Lead with an open, nondefensive mindset"
+        ],
+        [
+          5,
+          "scripts",
+          "Choose less combative wording"
+        ],
+        [
+          4,
+          "scripts",
+          "Clarify the concern before responding"
+        ],
+        [
+          6,
+          "scripts",
+          "Compare options and offer alternatives"
+        ],
+        [
+          10,
+          "scripts",
+          "Respond to changing or difficult requests"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Building Agreement & Securing Decisions",
+      "summary": "Move from explanation to shared support, an explicit decision, and next actions.",
+      "refs": [
+        [
+          8,
+          "principles",
+          "Use the IDEAL response framework"
+        ],
+        [
+          8,
+          "scripts",
+          "Ask directly for a decision"
+        ],
+        [
+          6,
+          "principles",
+          "Choose tactics that move the conversation forward"
+        ],
+        [
+          9,
+          "scripts",
+          "Confirm what was decided afterward"
+        ],
+        [
+          3,
+          "questions",
+          "Identify the decision-maker early"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Following Up & Managing Expectations",
+      "summary": "Summarize decisions, document open questions, and sustain stakeholder trust.",
+      "refs": [
+        [
+          9,
+          "principles",
+          "Follow up promptly and filter feedback responsibly"
+        ],
+        [
+          9,
+          "scripts",
+          "Send a useful decision recap"
+        ],
+        [
+          10,
+          "principles",
+          "Reset expectations when the approach changes"
+        ],
+        [
+          3,
+          "principles",
+          "Plan for the meeting outcome"
+        ],
+        [
+          11,
+          "questions",
+          "Ensure roles and project information are clear"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Managing Changes, Constraints & Mistakes",
+      "summary": "Handle scope changes, limitations, uncertainty, accountability, and corrections.",
+      "refs": [
+        [
+          10,
+          "principles",
+          "Diagnose why changes are requested"
+        ],
+        [
+          10,
+          "scripts",
+          "Discuss scope and own mistakes constructively"
+        ],
+        [
+          7,
+          "principles",
+          "Explain resource, technology, and standard constraints"
+        ],
+        [
+          6,
+          "principles",
+          "Propose an alternative or postpone responsibly"
+        ],
+        [
+          11,
+          "principles",
+          "Secure necessary resources and decision authority"
+        ]
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": 1,
+      "title": "First discovery meeting",
+      "chapter_id": 2,
+      "section_id": "questions",
+      "html": "<p><strong>Goal:</strong> Understand the problem before accepting a proposed design solution.</p>\n<p><strong>Say:</strong> “What is happening today that makes this project necessary?” / “Who is most affected?” / “What would success look like three months after launch?” / “What have you already tried?”</p>\n<p><strong>Avoid:</strong> “What colors and pages do you want?” as the only discovery questions.</p>\n<p><strong>Next step:</strong> Confirm outcomes, users, constraints, owner, and open questions in writing.</p>\n",
+      "text": "Goal: Understand the problem before accepting a proposed design solution. Say: “What is happening today that makes this project necessary?” / “Who is most affected?” / “What would success look like three months after launch?” / “What have you already tried?” Avoid: “What colors and pages do you want?” as the only discovery questions. Next step: Confirm outcomes, users, constraints, owner, and open questions in writing."
+    },
+    {
+      "id": 2,
+      "title": "Client arrives with a specific solution",
+      "chapter_id": 4,
+      "section_id": "questions",
+      "html": "<p><strong>Goal:</strong> Discover the requirement underneath the request.</p>\n<p><strong>Say:</strong> “We can explore that. What problem do you expect this feature to solve?” / “How will we know it worked?”</p>\n<p><strong>Avoid:</strong> “That's not good UX,” or immediately promising to build it.</p>\n<p><strong>Next step:</strong> Compare possible solutions against the same objective.</p>\n",
+      "text": "Goal: Discover the requirement underneath the request. Say: “We can explore that. What problem do you expect this feature to solve?” / “How will we know it worked?” Avoid: “That's not good UX,” or immediately promising to build it. Next step: Compare possible solutions against the same objective."
+    },
+    {
+      "id": 3,
+      "title": "Presenting a website or prototype",
+      "chapter_id": 3,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Lead with a problem and an intended experience rather than asking for aesthetic approval.</p>\n<p><strong>Say:</strong> “I'll walk through this as a first-time customer. The task is to find a service, understand its value, and request a quote. As we go, let's look for points where the customer might hesitate.”</p>\n<p><strong>Avoid:</strong> “Here are my screens. What do you think?”</p>\n<p><strong>Next step:</strong> Ask targeted questions and record decisions separately from suggestions.</p>\n",
+      "text": "Goal: Lead with a problem and an intended experience rather than asking for aesthetic approval. Say: “I'll walk through this as a first-time customer. The task is to find a service, understand its value, and request a quote. As we go, let's look for points where the customer might hesitate.” Avoid: “Here are my screens. What do you think?” Next step: Ask targeted questions and record decisions separately from suggestions."
+    },
+    {
+      "id": 4,
+      "title": "Explaining a technical decision to a nontechnical client",
+      "chapter_id": 7,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Translate implementation into a consequence the client cares about.</p>\n<p><strong>Say:</strong> “This approach means the page can adapt to different screen sizes without us maintaining separate versions. The benefit is a more consistent experience and less maintenance work.”</p>\n<p><strong>Avoid:</strong> A string of implementation terms without purpose or impact.</p>\n<p><strong>Next step:</strong> Offer details if the client wants them; do not conceal real trade-offs.</p>\n",
+      "text": "Goal: Translate implementation into a consequence the client cares about. Say: “This approach means the page can adapt to different screen sizes without us maintaining separate versions. The benefit is a more consistent experience and less maintenance work.” Avoid: A string of implementation terms without purpose or impact. Next step: Offer details if the client wants them; do not conceal real trade-offs."
+    },
+    {
+      "id": 5,
+      "title": "“I don't like this design”",
+      "chapter_id": 4,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Understand whether this is preference, brand concern, usability risk, or an unspoken requirement.</p>\n<p><strong>Say:</strong> “Which part concerns you most?” / “What isn't working for you or the intended audience?” / “Can you show me an example of the effect you're looking for?”</p>\n<p><strong>Avoid:</strong> “Well, I like it,” or “Design is subjective.”</p>\n<p><strong>Next step:</strong> Rephrase the concern as a testable design requirement.</p>\n",
+      "text": "Goal: Understand whether this is preference, brand concern, usability risk, or an unspoken requirement. Say: “Which part concerns you most?” / “What isn't working for you or the intended audience?” / “Can you show me an example of the effect you're looking for?” Avoid: “Well, I like it,” or “Design is subjective.” Next step: Rephrase the concern as a testable design requirement."
+    },
+    {
+      "id": 6,
+      "title": "“Make the logo bigger”",
+      "chapter_id": 7,
+      "section_id": "questions",
+      "html": "<p><strong>Goal:</strong> Investigate the underlying need for recognition or brand prominence.</p>\n<p><strong>Say:</strong> “Is the concern that people won't recognize the company, or that the page doesn't feel branded enough? I can compare ways to improve that without taking space away from the main task.”</p>\n<p><strong>Avoid:</strong> A rigid argument over logo dimensions.</p>\n<p><strong>Next step:</strong> Show variants at realistic viewport sizes with relevant content.</p>\n",
+      "text": "Goal: Investigate the underlying need for recognition or brand prominence. Say: “Is the concern that people won't recognize the company, or that the page doesn't feel branded enough? I can compare ways to improve that without taking space away from the main task.” Avoid: A rigid argument over logo dimensions. Next step: Show variants at realistic viewport sizes with relevant content."
+    },
+    {
+      "id": 7,
+      "title": "Client requests many homepage features",
+      "chapter_id": 1,
+      "section_id": "principles",
+      "html": "<p><strong>Goal:</strong> Surface priorities and protect the user's ability to locate the main task.</p>\n<p><strong>Say:</strong> “All four services matter, but visitors may not need equal access to them immediately. Which is the most important task for a first-time customer? We can keep the others discoverable without making them all primary.”</p>\n<p><strong>Avoid:</strong> Assuming every executive request is irrational.</p>\n<p><strong>Next step:</strong> Agree on the hierarchy and criteria for prominence.</p>\n",
+      "text": "Goal: Surface priorities and protect the user's ability to locate the main task. Say: “All four services matter, but visitors may not need equal access to them immediately. Which is the most important task for a first-time customer? We can keep the others discoverable without making them all primary.” Avoid: Assuming every executive request is irrational. Next step: Agree on the hierarchy and criteria for prominence."
+    },
+    {
+      "id": 8,
+      "title": "A stakeholder challenges your research",
+      "chapter_id": 7,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> State what the evidence establishes—and what it doesn't.</p>\n<p><strong>Say:</strong> “Here's what we observed in the test and how many participants were involved. It suggests a problem with the label. We haven't yet verified whether the proposed change fixes it, so I'd recommend a focused follow-up test.”</p>\n<p><strong>Avoid:</strong> “Research proves I'm right.”</p>\n<p><strong>Next step:</strong> Record evidence strength and remaining uncertainty.</p>\n",
+      "text": "Goal: State what the evidence establishes—and what it doesn't. Say: “Here's what we observed in the test and how many participants were involved. It suggests a problem with the label. We haven't yet verified whether the proposed change fixes it, so I'd recommend a focused follow-up test.” Avoid: “Research proves I'm right.” Next step: Record evidence strength and remaining uncertainty."
+    },
+    {
+      "id": 9,
+      "title": "The client prefers an alternative design",
+      "chapter_id": 6,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Compare consequences rather than defend authorship.</p>\n<p><strong>Say:</strong> “That's a valid alternative. Let's put both approaches next to each other and look at how each supports the user's task, the business goal, and the delivery constraints.”</p>\n<p><strong>Avoid:</strong> Making comparisons unfair through selective criteria.</p>\n<p><strong>Next step:</strong> Choose, test, or explicitly defer based on evidence.</p>\n",
+      "text": "Goal: Compare consequences rather than defend authorship. Say: “That's a valid alternative. Let's put both approaches next to each other and look at how each supports the user's task, the business goal, and the delivery constraints.” Avoid: Making comparisons unfair through selective criteria. Next step: Choose, test, or explicitly defer based on evidence."
+    },
+    {
+      "id": 10,
+      "title": "Client and developer disagree",
+      "chapter_id": 6,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Separate user needs, business needs, and implementation facts.</p>\n<p><strong>Say:</strong> “We agree that customers need to know their order status. Can engineering explain what updates are technically available? Then we can design the clearest experience within those constraints.”</p>\n<p><strong>Avoid:</strong> Treating engineering as an obstacle or promising a feature before checking feasibility.</p>\n<p><strong>Next step:</strong> Document the feasible options and the decision owner.</p>\n",
+      "text": "Goal: Separate user needs, business needs, and implementation facts. Say: “We agree that customers need to know their order status. Can engineering explain what updates are technically available? Then we can design the clearest experience within those constraints.” Avoid: Treating engineering as an obstacle or promising a feature before checking feasibility. Next step: Document the feasible options and the decision owner."
+    },
+    {
+      "id": 11,
+      "title": "Feedback is vague or contradictory",
+      "chapter_id": 4,
+      "section_id": "questions",
+      "html": "<p><strong>Goal:</strong> Clarify evaluation criteria and changing priorities.</p>\n<p><strong>Say:</strong> “When you say ‘more engaging,’ what behavior do you want customers to take? Could you give me an example?” / “I hear two priorities—simplicity and comprehensive information. Which should take precedence for this audience?”</p>\n<p><strong>Avoid:</strong> Iterating endlessly on undefined adjectives.</p>\n<p><strong>Next step:</strong> Write an agreed, observable requirement.</p>\n",
+      "text": "Goal: Clarify evaluation criteria and changing priorities. Say: “When you say ‘more engaging,’ what behavior do you want customers to take? Could you give me an example?” / “I hear two priorities—simplicity and comprehensive information. Which should take precedence for this audience?” Avoid: Iterating endlessly on undefined adjectives. Next step: Write an agreed, observable requirement."
+    },
+    {
+      "id": 12,
+      "title": "The meeting becomes defensive",
+      "chapter_id": 5,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Reduce personal threat and return to shared concerns.</p>\n<p><strong>Say:</strong> “I think we're reacting to different risks. You're concerned about customers missing the promotion; I'm concerned about obscuring checkout. Could we look at options that address both?”</p>\n<p><strong>Avoid:</strong> “You're wrong,” sarcasm, or public embarrassment.</p>\n<p><strong>Next step:</strong> Agree on the problem; if necessary, pause the decision and gather evidence.</p>\n",
+      "text": "Goal: Reduce personal threat and return to shared concerns. Say: “I think we're reacting to different risks. You're concerned about customers missing the promotion; I'm concerned about obscuring checkout. Could we look at options that address both?” Avoid: “You're wrong,” sarcasm, or public embarrassment. Next step: Agree on the problem; if necessary, pause the decision and gather evidence."
+    },
+    {
+      "id": 13,
+      "title": "Someone interrupts repeatedly",
+      "chapter_id": 3,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Preserve their concern without losing the meeting's purpose.</p>\n<p><strong>Say:</strong> “That's relevant, and I want to capture it. Could I finish the user flow first? Then we'll return to the question and evaluate it together.”</p>\n<p><strong>Avoid:</strong> Dismissing the person or allowing every tangent to hijack the session.</p>\n<p><strong>Next step:</strong> Return to the recorded question as promised.</p>\n",
+      "text": "Goal: Preserve their concern without losing the meeting's purpose. Say: “That's relevant, and I want to capture it. Could I finish the user flow first? Then we'll return to the question and evaluate it together.” Avoid: Dismissing the person or allowing every tangent to hijack the session. Next step: Return to the recorded question as promised."
+    },
+    {
+      "id": 14,
+      "title": "You don't know the answer",
+      "chapter_id": 7,
+      "section_id": "questions",
+      "html": "<p><strong>Goal:</strong> Preserve trust by separating knowledge from speculation.</p>\n<p><strong>Say:</strong> “I don't have enough information to answer that confidently. I'll check with engineering and confirm what is feasible before we make the decision.”</p>\n<p><strong>Avoid:</strong> Inventing a rationale or giving a deadline you haven't checked.</p>\n<p><strong>Next step:</strong> Assign a specific owner and follow-up point.</p>\n",
+      "text": "Goal: Preserve trust by separating knowledge from speculation. Say: “I don't have enough information to answer that confidently. I'll check with engineering and confirm what is feasible before we make the decision.” Avoid: Inventing a rationale or giving a deadline you haven't checked. Next step: Assign a specific owner and follow-up point."
+    },
+    {
+      "id": 15,
+      "title": "The client wants a change outside scope",
+      "chapter_id": 10,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Acknowledge the value and make the trade-off transparent.</p>\n<p><strong>Say:</strong> “That sounds useful. It's not included in the current release, so we should decide whether to replace a planned feature, extend the timeline, or schedule it for a later phase.”</p>\n<p><strong>Avoid:</strong> Unqualified yes; blaming the client for requesting change.</p>\n<p><strong>Next step:</strong> Record the proposed scope adjustment and obtain approval.</p>\n",
+      "text": "Goal: Acknowledge the value and make the trade-off transparent. Say: “That sounds useful. It's not included in the current release, so we should decide whether to replace a planned feature, extend the timeline, or schedule it for a later phase.” Avoid: Unqualified yes; blaming the client for requesting change. Next step: Record the proposed scope adjustment and obtain approval."
+    },
+    {
+      "id": 16,
+      "title": "A decision is stalled",
+      "chapter_id": 8,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Identify why it cannot yet be made.</p>\n<p><strong>Say:</strong> “What information or approval are we missing? If we can't decide today, can we agree who will gather it and when we'll revisit the choice?”</p>\n<p><strong>Avoid:</strong> Ending with “We'll circle back” and no owner or date.</p>\n<p><strong>Next step:</strong> Record the decision trigger and decision owner.</p>\n",
+      "text": "Goal: Identify why it cannot yet be made. Say: “What information or approval are we missing? If we can't decide today, can we agree who will gather it and when we'll revisit the choice?” Avoid: Ending with “We'll circle back” and no owner or date. Next step: Record the decision trigger and decision owner."
+    },
+    {
+      "id": 17,
+      "title": "You were wrong",
+      "chapter_id": 10,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Rebuild trust through accountability and corrective action.</p>\n<p><strong>Say:</strong> “I was wrong about that interaction. The current version causes a problem for keyboard users. I'll correct it, verify the fix, and update the team with what changed.”</p>\n<p><strong>Avoid:</strong> Defending an invalid choice or shifting blame.</p>\n<p><strong>Next step:</strong> Verify the correction and record any impact.</p>\n",
+      "text": "Goal: Rebuild trust through accountability and corrective action. Say: “I was wrong about that interaction. The current version causes a problem for keyboard users. I'll correct it, verify the fix, and update the team with what changed.” Avoid: Defending an invalid choice or shifting blame. Next step: Verify the correction and record any impact."
+    },
+    {
+      "id": 18,
+      "title": "Closing the meeting",
+      "chapter_id": 9,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Convert discussion into a shared decision.</p>\n<p><strong>Say:</strong> “We agreed to proceed with version B for testing. The open issue is the mobile flow. I'll update the prototype; engineering will check feasibility; product will approve the final direction after the test. Is that everyone's understanding?”</p>\n<p><strong>Avoid:</strong> Assuming silence means approval.</p>\n<p><strong>Next step:</strong> Send a prompt written recap.</p>\n",
+      "text": "Goal: Convert discussion into a shared decision. Say: “We agreed to proceed with version B for testing. The open issue is the mobile flow. I'll update the prototype; engineering will check feasibility; product will approve the final direction after the test. Is that everyone's understanding?” Avoid: Assuming silence means approval. Next step: Send a prompt written recap."
+    },
+    {
+      "id": 19,
+      "title": "Following up after a difficult conversation",
+      "chapter_id": 9,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Give an unresolved concern proper attention.</p>\n<p><strong>Say:</strong> “Thanks for speaking up earlier. I want to understand your concern more fully, especially the risk you see for launch. Could we spend ten minutes reviewing it?”</p>\n<p><strong>Avoid:</strong> Isolating dissenters merely to persuade them or suppressing material concerns from the official decision record.</p>\n<p><strong>Next step:</strong> Incorporate relevant new facts into the shared record.</p>\n",
+      "text": "Goal: Give an unresolved concern proper attention. Say: “Thanks for speaking up earlier. I want to understand your concern more fully, especially the risk you see for launch. Could we spend ten minutes reviewing it?” Avoid: Isolating dissenters merely to persuade them or suppressing material concerns from the official decision record. Next step: Incorporate relevant new facts into the shared record."
+    },
+    {
+      "id": 20,
+      "title": "Reporting progress to a client",
+      "chapter_id": 10,
+      "section_id": "scripts",
+      "html": "<p><strong>Goal:</strong> Make the client's understanding of project status reliable.</p>\n<p><strong>Say:</strong> “We've finished the navigation prototype and are waiting on the content inventory. The main risk is that missing content could affect page structure. If we receive it by Wednesday, we can keep the planned review date; otherwise we'll propose a revised sequence.”</p>\n<p><strong>Avoid:</strong> A long list of technical activities without status, impact, or decisions needed.</p>\n<p><strong>Next step:</strong> Use consistent status, risk, blocker, and action fields.</p>\n<hr />\n",
+      "text": "Goal: Make the client's understanding of project status reliable. Say: “We've finished the navigation prototype and are waiting on the content inventory. The main risk is that missing content could affect page structure. If we receive it by Wednesday, we can keep the planned review date; otherwise we'll propose a revised sequence.” Avoid: A long list of technical activities without status, impact, or decisions needed. Next step: Use consistent status, risk, blocker, and action fields."
+    }
+  ],
+  "review": [
+    {
+      "id": 1,
+      "title": "Great Designers Are Great Communicators",
+      "title_found": true,
+      "source_words": 6600,
+      "summary_words": 412
+    },
+    {
+      "id": 2,
+      "title": "Stakeholders Are People Too",
+      "title_found": true,
+      "source_words": 7946,
+      "summary_words": 401
+    },
+    {
+      "id": 3,
+      "title": "Design the Meeting",
+      "title_found": true,
+      "source_words": 8571,
+      "summary_words": 536
+    },
+    {
+      "id": 4,
+      "title": "Listen to Understand",
+      "title_found": true,
+      "source_words": 6976,
+      "summary_words": 388
+    },
+    {
+      "id": 5,
+      "title": "Get in the Right Mindset",
+      "title_found": true,
+      "source_words": 7521,
+      "summary_words": 402
+    },
+    {
+      "id": 6,
+      "title": "Form a Response",
+      "title_found": true,
+      "source_words": 6058,
+      "summary_words": 456
+    },
+    {
+      "id": 7,
+      "title": "Choose a Message",
+      "title_found": true,
+      "source_words": 6054,
+      "summary_words": 639
+    },
+    {
+      "id": 8,
+      "title": "Lock In Agreement",
+      "title_found": true,
+      "source_words": 5097,
+      "summary_words": 381
+    },
+    {
+      "id": 9,
+      "title": "Follow Up Afterward",
+      "title_found": true,
+      "source_words": 3679,
+      "summary_words": 383
+    },
+    {
+      "id": 10,
+      "title": "Dealing with Changes",
+      "title_found": true,
+      "source_words": 6469,
+      "summary_words": 468
+    },
+    {
+      "id": 11,
+      "title": "How Executives Can Help Designers",
+      "title_found": true,
+      "source_words": 5836,
+      "summary_words": 407
+    }
+  ]
+}
